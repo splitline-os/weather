@@ -4,10 +4,10 @@
     "description": "Route waypoint sampling, wind-vector math, and Open-Meteo weather enrichment for endurance activities.",
     "type": "library",
     "license": "MIT",
-    "homepage": "https://github.com/splitline-php/ingest",
+    "homepage": "https://github.com/splitline-os/ingest",
     "support": {
-        "issues": "https://github.com/splitline-php/ingest/issues",
-        "source": "https://github.com/splitline-php/ingest"
+        "issues": "https://github.com/splitline-os/ingest/issues",
+        "source": "https://github.com/splitline-os/ingest"
     },
     "require": {
         "php": "^8.5",
